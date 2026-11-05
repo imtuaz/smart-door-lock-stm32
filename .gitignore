@@ -1,0 +1,23 @@
+# Credentials - never commit
+esp8266/door_alert/secrets.h
+
+# Host build
+build/
+
+# Keil / STM32CubeIDE outputs
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.crf
+*.dep
+*.uvguix.*
+Objects/
+Listings/
+Debug/
+Release/
+.vscode/
