@@ -1,3 +1,7 @@
+## Demo
+
+[![Smart door lock demo](https://img.youtube.com/vi/KqCW7kBANcY/0.jpg)](https://www.youtube.com/watch?v=KqCW7kBANcY)
+
 # Smart Door Lock — STM32F103 + RFID + Keypad + ESP8266
 
 *Khóa cửa tự động thông minh — đồ án môn Vi điều khiển, HCMUS (2025).*
